@@ -1,0 +1,14 @@
+# ASH (Automated Security Helper) settings for this repository.
+# The suppressions below cover only the committed result folders, so new results are still scanned.
+global_settings:
+  severity_threshold: MEDIUM
+  suppressions:
+    - rule_id: SECRET-BASE64-HIGH-ENTROPY-STRING
+      path: replay-bench/results/2026-11-04/runs.json
+      reason: Recorded replay-bench runs. The flagged values are long agent answer texts (Markdown), not credentials. All inputs are synthetic.
+    - rule_id: SECRET-BASE64-HIGH-ENTROPY-STRING
+      path: replay-bench/results/2026-11-04-r2/runs.json
+      reason: Recorded replay-bench runs. The flagged values are long agent answer texts (Markdown), not credentials. All inputs are synthetic.
+    - rule_id: SECRET-BASE64-HIGH-ENTROPY-STRING
+      path: replay-bench/results/2026-11-09/runs.json
+      reason: Recorded replay-bench runs. The flagged values are long agent answer texts (Markdown), not credentials. All inputs are synthetic.

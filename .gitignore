@@ -1,0 +1,22 @@
+# Never commit customer or account data
+data/
+*.local.*
+*.secret*
+.env
+*.pem
+cloudtrail-*.json
+cur-*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Outputs (test results under replay-bench/results/ and tests/results/ ARE committed)
+out/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

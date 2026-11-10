@@ -1,0 +1,3 @@
+# The skill scripts in graviton-rollout-capacity/ use the Python standard library only (Python 3.9+).
+# replay-bench/grade.py needs boto3 and Amazon Bedrock access for the judge model.
+boto3>=1.34
